@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TideShift - Design</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>TideShift - Car Design</h1>
+  </header>
+
+  <main>
+    <section id="car-preview">
+      <!-- Working SVG car -->
+      <svg id="car-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 300">
+        <!-- Nosecone -->
+        <rect id="nosecone" x="350" y="130" width="70" height="40" rx="5" fill="#00AEEF" />
+        
+        <!-- Body -->
+        <rect id="body" x="200" y="110" width="150" height="80" rx="15" fill="#00AEEF" />
+        
+        <!-- Sidepods -->
+        <rect id="sidepod-left" x="200" y="110" width="40" height="80" fill="#007B9E" />
+        <rect id="sidepod-right" x="310" y="110" width="40" height="80" fill="#007B9E" />
+        
+        <!-- Halo -->
+        <rect id="halo" x="250" y="90" width="40" height="20" fill="#FFFFFF" />
+        
+        <!-- Rear Wing -->
+        <rect id="rearwing" x="150" y="90" width="20" height="120" fill="#00AEEF" />
+        
+        <!-- Wheels -->
+        <circle id="front-wheel" cx="430" cy="150" r="20" fill="#333" stroke="#555" stroke-width="4" />
+        <circle id="rear-wheel" cx="180" cy="150" r="20" fill="#333" stroke="#555" stroke-width="4" />
+      </svg>
+    </section>
+
+    <section id="sliders">
+      <div class="slider-group">
+        <label for="nose-length">Nosecone Length (0–70 mm)</label>
+        <input type="range" id="nose-length" min="0" max="70" value="35">
+      </div>
+
+      <div class="slider-group">
+        <label for="wheel-diameter">Wheel Diameter (20–40 mm)</label>
+        <input type="range" id="wheel-diameter" min="20" max="40" value="30">
+      </div>
+
+      <div class="slider-group">
+        <label for="sidepod-width">Sidepod Width (30–60 mm)</label>
+        <input type="range" id="sidepod-width" min="30" max="60" value="45">
+      </div>
+
+      <div class="slider-group">
+        <label for="halo-position">Halo Position (0–70 mm)</label>
+        <input type="range" id="halo-position" min="0" max="70" value="35">
+      </div>
+
+      <div class="slider-group">
+        <label for="rear-wing-size">Rear Wing Size (10–60 mm)</label>
+        <input type="range" id="rear-wing-size" min="10" max="60" value="35">
+      </div>
+    </section>
+
+    <section id="actions">
+      <button id="simulate-btn">Simulate</button>
+      <div id="drag-score-display">Drag Score: --</div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
